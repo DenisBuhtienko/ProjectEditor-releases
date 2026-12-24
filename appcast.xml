@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Project Editor</title>
+    <item>
+      <title>Версия 5.17</title>
+      <pubDate>Thu, 24 Dec 2026 16:27:45 -0000</pubDate>
+      <sparkle:version>5.17</sparkle:version>
+      <sparkle:shortVersionString>5.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Экспорт в HTML: дерево с раскрытием разделов, уровни, поиск, кружки и полосы Ганта. Кружки по общему шаблону и в файлах, где их правила не сохранены (например, «Отставание от плана»). На обрезанном .mpp — понятное сообщение «файл неполный».]]></description>
+      <enclosure url="https://raw.githubusercontent.com/DenisBuhtienko/ProjectEditor-releases/main/ProjectEditor-5.17.pkg" length="91881525" type="application/octet-stream"
+                 sparkle:installationType="package" sparkle:edSignature="lDD0rd496jtBaOybofcZlLDg1OpR4lU6Wmh9l9lAYGL0hX2oDhU1lFL8i8UMq0SbjooHRiZks/02j5oppfFzBw=="/>
+    </item>
+  </channel>
+</rss>
